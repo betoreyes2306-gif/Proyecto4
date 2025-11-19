@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Venta de Carros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Super Autos</h1>
+        <p>Tu tienda confiable de autos</p>
+    </header>
+
+   <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+<section id="inicio">
+        <h2>Bienvenido</h2>
+        <p>Explora los mejores autos del mercado, precios bajos y calidad garantizada.</p>
+    </section>
+
+
+
+      <section id="modelos">
+        <h2>Modelos Disponibles</h2>
+
+        <div class="carro">
+            <img src="imagenes/challenger.jpg" alt="Dodge Challenger">
+            <h3>Dodge Challenger 2022</h3>
+            <p>Precio: $30,000</p>           
+        </div>
+
+        <div class="carro">
+            <img src="imagenes/Range Rover.jpg" alt="Range Rover">
+            <h3>Range Rover 2023</h3>
+            <p>Precio: $25,000</p>
+        </div>
+
+        <div class="carro">
+            <img src="imagenes/Tesla Model 3.jpg" alt="Tesla Model 3">
+            <h3>Tesla Model 3</h3>
+            <p>Precio: $28,000</p>
+        </div>
+
+        <h3>Selecciona un año:</h3>
+        <select>
+            <option>Modelo 2020</option>
+            <option>Modelo 2021</option>
+            <option>Modelo 2022</option>
+            <option>Modelo 2023</option>
+            <option>Modelo 2024</option>
+            <option>Modelo 2025</option>
+        </select>
+    </section>
+
+<section id="ofertas">
+        <h2>Ofertas</h2>
+        <p><strong>Dodge Challenger:</strong> Antes $30,000 → <span style="color: red;">$27,500</span></p>
+        <p><strong>Range Rover:</strong> Antes $25,000 → <span style="color: red;">$23,000</span></p>
+    </section>
+
+     <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Correo: contacto@superautos.com</p>
+        <p>Teléfono: 55 1234 5678</p>
+    </section>
+
+    <section id="formulario-comprador">
+    <h2>Formulario de compra</h2>
+    <form action="#" method="POST">
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="telefono">Teléfono:</label><br>
+        <input type="tel" id="telefono" name="telefono" required><br><br>
+
+        <label for="modelo">Modelo de interés:</label><br>
+        <input type="text" id="modelo" name="modelo"><br><br>
+
+        <button type="submit">Enviar datos</button>
+    </form>
+</section>
+
+
+    <footer>
+        <p>&copy; 2025 Carros Rápidos. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

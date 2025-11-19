@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+
+  <head>
+
+    <meta charset="UTF-8">
+
+    <title>Polígono</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+  </head>
+
+  <body>
+
+   <form>
+  <label for="lados">Número de lados:</label>
+  <input type="number" id="lados" name="lados" min="3" max="20">
+  <br><br>
+  <button type="button" onclick="dibujarPoligono()">Dibujar Polígono</button>
+  <button type="button" onclick="dibujarLinea()">Dibujar Línea</button>
+</form>
+
+<p id="infoAngulo" style="text-align:center; color:white;"></p>
+
+<div class="dibujo">
+  <canvas id="canvas" width="400" height="400"></canvas>
+</div>
+
+
+</div>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>

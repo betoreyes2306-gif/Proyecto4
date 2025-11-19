@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recarga de Móviles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Recarga tu Celular 📱</h1>
+
+   <div class="formulario">
+    <label for="compania">Compañía:</label>
+    <select id="compania">
+        <option value="">Selecciona una opción</option>
+        <option value="telcel">Telcel</option>
+        <option value="movistar">Movistar</option>
+        <option value="att">AT&T</option>
+    </select>
+</div>
+
+
+      <label for="telefono">Número de Teléfono:</label>
+      <input type="text" id="telefono" placeholder="Ej: 3001234567" />
+
+      <label for="monto">Monto:</label>
+      <input type="number" id="monto" placeholder="Ej: 10000" />
+
+      <button id="btnRecargar">Recargar</button>
+
+      <p id="mensaje"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
